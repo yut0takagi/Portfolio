@@ -74,14 +74,6 @@ export const AudioOverview = ({ text = defaultText }) => {
     } catch {}
   };
 
-  const stopTTS = () => {
-    try {
-      const synth = window.speechSynthesis;
-      synth.cancel();
-      setIsPlaying(false);
-    } catch {}
-  };
-
   const toggle = async () => {
     if (mode === "file") {
       const audio = audioRef.current;
