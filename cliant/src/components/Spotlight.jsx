@@ -32,7 +32,7 @@ export const Spotlight = () => {
 
   useEffect(() => {
     if (prefersReducedMotion) return;
-    timerRef.current = setInterval(() => next(), 4000);
+    timerRef.current = setInterval(() => setIndex((i) => (i + 1) % slides.length), 4000);
     return () => clearInterval(timerRef.current);
   }, [prefersReducedMotion]);
 

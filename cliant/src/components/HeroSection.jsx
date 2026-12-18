@@ -41,7 +41,7 @@ export const HeroSection = () => {
     return () => {
       if (vantaEffect) vantaEffect.destroy();
     };
-  }, [vantaEffect]);
+  }, [vantaEffect, prefersReducedMotion]);
 
   // Scroll-driven transforms for Apple-like parallax
   const { scrollYProgress } = useScroll({ target: vantaRef, offset: ["start start", "end start"] });
